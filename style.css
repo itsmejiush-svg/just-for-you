@@ -1,0 +1,367 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    margin:0;
+    overflow-x:hidden;
+    overflow-y:auto;
+
+    font-family:'Poppins',sans-serif;
+
+    background:
+    radial-gradient(circle at top,#210014 0%,#000000 60%);
+
+    color:white;
+
+}
+
+/* Loader */
+
+#loader{
+
+    position:fixed;
+    inset:0;
+
+    background:#000;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999;
+
+}
+
+.loader-content{
+
+    text-align:center;
+
+}
+
+.loader-content h1{
+
+    font-family:'Great Vibes',cursive;
+    font-size:60px;
+    color:#ff4da6;
+
+    text-shadow:0 0 20px hotpink;
+
+}
+
+.loader-content p{
+
+    margin-top:20px;
+    font-size:18px;
+
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+    position:relative;
+    z-index:2;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:min(90%, 900px);
+    height:85%;
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.12);
+    border-radius:30px;
+    backdrop-filter:blur(18px);
+    box-shadow:0 0 40px rgba(255,20,147,.25);
+    z-index:-1;
+}
+
+.main-title{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:82px;
+
+    color:#ff4da6;
+
+    text-shadow:
+    0 0 10px #ff1493,
+    0 0 25px #ff1493,
+    0 0 45px #ff1493,
+    0 0 70px #ff1493,
+    0 0 100px hotpink;
+
+}
+
+.subtitle{
+
+    margin-top:20px;
+
+    font-size:22px;
+
+    opacity:.9;
+
+}
+
+button{
+    margin-top:35px;
+    padding:18px 45px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(135deg,#ff0077,#ff5fa2);
+    color:#fff;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.4s;
+    box-shadow:
+        0 0 20px #ff1493,
+        0 0 40px #ff149355;
+}
+
+button:hover{
+    transform:scale(1.08);
+    box-shadow:
+        0 0 30px #ff1493,
+        0 0 60px #ff1493;
+}
+
+/* Sections */
+
+section{
+
+    padding:80px 20px;
+
+    text-align:center;
+
+}
+
+.hidden{
+
+    display:none;
+
+}
+
+/* Gallery */
+
+.gallery h2{
+
+    font-size:42px;
+
+    margin-bottom:30px;
+
+}
+
+.slider{
+
+    display:flex;
+
+    gap:20px;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+.slider img{
+
+    width:260px;
+
+    height:330px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    border:3px solid hotpink;
+
+    box-shadow:0 0 20px hotpink;
+
+    transition:.4s;
+
+}
+
+.slider img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* Letter */
+
+.letter{
+
+    max-width:850px;
+
+    margin:auto;
+
+}
+
+.letter h2{
+
+    font-size:46px;
+
+    margin-bottom:25px;
+
+}
+
+#typing{
+
+    font-size:22px;
+
+    line-height:2;
+
+}
+
+/* Timer */
+
+.timer h2{
+
+    font-size:44px;
+
+}
+
+#loveTimer{
+
+    margin-top:25px;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    color:#ff66b3;
+
+}
+
+/* Final */
+
+.final h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:70px;
+
+    color:#ff4da6;
+
+}
+
+.final p{
+
+    margin-top:25px;
+
+    font-size:22px;
+
+    line-height:2;
+
+}
+
+.final h2{
+
+    margin-top:40px;
+
+    font-size:40px;
+
+    color:#ff66b3;
+
+}
+
+/* Floating Hearts */
+
+.heart{
+
+position:fixed;
+
+bottom:-40px;
+
+animation:flowerFloat 9s linear forwards;
+
+pointer-events:none;
+
+z-index:999;
+
+filter:drop-shadow(0 0 10px hotpink);
+
+}
+
+@keyframes flowerFloat{
+
+0%{
+
+transform:translateY(0) rotate(0deg);
+
+opacity:0;
+
+}
+
+15%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+
+translateY(-120vh)
+
+rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes float{
+
+    to{
+
+        transform:translateY(-120vh) rotate(360deg);
+
+        opacity:0;
+
+    }
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.main-title{
+
+font-size:55px;
+
+}
+
+.subtitle{
+
+font-size:18px;
+
+}
+
+.slider img{
+
+width:180px;
+
+height:240px;
+
+}
+
+}
